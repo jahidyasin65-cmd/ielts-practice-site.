@@ -1,0 +1,72 @@
+{
+  "sets": [
+    {
+      "id": "l-campus-1",
+      "module": "Academic",
+      "title": "Campus Orientation Briefing",
+      "subtitle": "Student services overview",
+      "estimatedTime": 15,
+      "transcript": "Welcome to Northbridge University. Today I will highlight key student services. The library is open from 8 a.m. to midnight on weekdays and 10 a.m. to 6 p.m. on weekends. To get your student ID card, visit the Hub in Building A. If you plan to join a club, the activities fair is on Friday in the main hall.",
+      "questions": [
+        {
+          "no": 1,
+          "type": "mcq",
+          "text": "When does the library close on weekdays?",
+          "options": [
+            "6 p.m.",
+            "8 p.m.",
+            "10 p.m.",
+            "Midnight"
+          ],
+          "answer": "Midnight"
+        },
+        {
+          "no": 2,
+          "type": "blank",
+          "text": "Student ID cards are issued in Building ______.",
+          "answer": "A"
+        },
+        {
+          "no": 3,
+          "type": "tfn",
+          "text": "The activities fair takes place on Saturday.",
+          "answer": "F"
+        }
+      ]
+    },
+    {
+      "id": "l-rent-1",
+      "module": "General Training",
+      "title": "Apartment Rental Phone Call",
+      "subtitle": "Discussing terms and viewing",
+      "estimatedTime": 12,
+      "transcript": "Hello, I'm calling about the two-bedroom flat on Oak Street. The rent is 900 dollars per month, including water but excluding electricity. A deposit of one month's rent is required. Viewings are available on Tuesday and Thursday evenings after 6.",
+      "questions": [
+        {
+          "no": 1,
+          "type": "blank",
+          "text": "The monthly rent is ______ dollars.",
+          "answer": "900"
+        },
+        {
+          "no": 2,
+          "type": "mcq",
+          "text": "Which utility is included?",
+          "options": [
+            "Electricity",
+            "Gas",
+            "Water",
+            "Internet"
+          ],
+          "answer": "Water"
+        },
+        {
+          "no": 3,
+          "type": "tfn",
+          "text": "Viewings are offered on Wednesday evenings.",
+          "answer": "F"
+        }
+      ]
+    }
+  ]
+}

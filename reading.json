@@ -1,0 +1,82 @@
+{
+  "sets": [
+    {
+      "id": "r-eco-1",
+      "module": "Academic",
+      "title": "The Future of Urban Farming",
+      "subtitle": "Vertical farms and food security",
+      "estimatedTime": 20,
+      "passages": [
+        {
+          "title": "Passage 1",
+          "text": "Many cities are turning to vertical farming to produce vegetables year-round. By stacking crops in climate-controlled buildings and using LED lighting, farmers can achieve high yields with less water. Critics argue that energy costs remain a barrier; however, renewable power and improved efficiency continue to reduce this problem."
+        }
+      ],
+      "questions": [
+        {
+          "no": 1,
+          "type": "mcq",
+          "text": "What is the main advantage of vertical farming mentioned?",
+          "options": [
+            "Lower labour cost",
+            "Year-round production with high yields",
+            "Improved taste",
+            "Soil regeneration"
+          ],
+          "answer": "Year-round production with high yields"
+        },
+        {
+          "no": 2,
+          "type": "tfn",
+          "text": "Vertical farms always increase energy use compared to traditional farming.",
+          "answer": "NG"
+        },
+        {
+          "no": 3,
+          "type": "blank",
+          "text": "Cities are turning to vertical farming to produce ______ year-round.",
+          "answer": "vegetables"
+        }
+      ]
+    },
+    {
+      "id": "r-gen-1",
+      "module": "General Training",
+      "title": "Community Centre Notice",
+      "subtitle": "Public announcement reading",
+      "estimatedTime": 15,
+      "passages": [
+        {
+          "title": "Notice",
+          "text": "The community centre will close for maintenance from 1\u20135 October. Gym members can use the Riverside facility during this period at no extra cost. Classes resume on 6 October with a revised timetable posted online."
+        }
+      ],
+      "questions": [
+        {
+          "no": 1,
+          "type": "tfn",
+          "text": "Members must pay more to use the Riverside gym during closure.",
+          "answer": "F"
+        },
+        {
+          "no": 2,
+          "type": "blank",
+          "text": "The centre reopens on ______ October.",
+          "answer": "6"
+        },
+        {
+          "no": 3,
+          "type": "mcq",
+          "text": "What happens between 1\u20135 October?",
+          "options": [
+            "New classes begin",
+            "The centre is closed for maintenance",
+            "Prices increase",
+            "Public meeting"
+          ],
+          "answer": "The centre is closed for maintenance"
+        }
+      ]
+    }
+  ]
+}
